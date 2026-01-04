@@ -1,0 +1,25 @@
+# Node / Next.js
+node_modules/
+.next/
+out/
+
+# Env
+.env
+.env.local
+.env.*.local
+
+# Logs
+npm-debug.log*
+pnpm-debug.log*
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Uploads temporales
+microservices/**/temp_uploads/
+
+# OS
+.DS_Store
+Thumbs.db
